@@ -77,14 +77,14 @@ pipeline {
                 echo '===== Vérification du fichier JAR ====='
 
                 bat '''
-                    dir target
+                dir target
 
-                    if exist target\%APP_JAR% (
-                        echo JAR trouvé
-                    ) else (
-                        echo JAR introuvable
-                        exit /b 1
-                    )
+                if exist "target\\%APP_JAR%" (
+                    echo JAR trouve
+                ) else (
+                    echo JAR introuvable
+                    exit /b 1
+                )
                 '''
             }
         }
