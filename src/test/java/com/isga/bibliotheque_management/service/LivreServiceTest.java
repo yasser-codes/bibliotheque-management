@@ -1,6 +1,7 @@
 package com.isga.bibliotheque_management.service;
 
 import com.isga.bibliotheque_management.entity.Livre;
+import com.isga.bibliotheque_management.repository.EmpruntRepository;
 import com.isga.bibliotheque_management.repository.LivreRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -18,8 +19,12 @@ class LivreServiceTest {
     @Autowired
     private LivreRepository livreRepository;
 
+    @Autowired
+    private EmpruntRepository empruntRepository;
+
     @BeforeEach
     void nettoyerBase() {
+        empruntRepository.deleteAll();
         livreRepository.deleteAll();
     }
 

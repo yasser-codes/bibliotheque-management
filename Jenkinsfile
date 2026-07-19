@@ -78,7 +78,7 @@ pipeline {
 
                 bat '''
                     dir target
-                    
+
                     if exist target\%APP_JAR% (
                         echo JAR trouvé
                     ) else (
