@@ -85,7 +85,7 @@ pipeline {
                         echo JAR introuvable
                         exit /b 1
                     )
-                    '''
+                '''
             }
         }
 
